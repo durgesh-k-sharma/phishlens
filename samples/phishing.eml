@@ -1,0 +1,8 @@
+Authentication-Results: mx.example.net; spf=fail; dkim=none; dmarc=fail
+Return-Path: <bounce@mailer.example>
+From: PayPal Security <alert@paypa1-secure.example>
+Reply-To: help@collector.example
+Subject: Your account is limited
+Content-Type: text/html; charset=utf-8
+
+<p>Verify now: <a href="http://203.0.113.9/login">https://www.paypal.com/verify</a></p>

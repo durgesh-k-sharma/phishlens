@@ -1,0 +1,7 @@
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+From: Example News <news@example.com>
+Reply-To: news@example.com
+Subject: Monthly update
+Content-Type: text/html; charset=utf-8
+
+<p>Read this month's <a href="https://example.com/news">update</a>.</p>

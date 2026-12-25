@@ -1,0 +1,16 @@
+From: Accounts <accounts@example.org>
+Subject: Invoice attached
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="b1"
+
+--b1
+Content-Type: text/plain
+
+Please open the invoice.
+--b1
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="invoice.pdf.exe"
+Content-Transfer-Encoding: base64
+
+TVogaGFybWxlc3MgcGxhY2Vob2xkZXI=
+--b1--
